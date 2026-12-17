@@ -1,10 +1,23 @@
+# Secrets
 .env
+
+# Python virtual environments
 .venv/
-data/
+venv/
+env/
+fusion_practice_dec/
+pyvenv.cfg
 __pycache__/
 *.pyc
+
+# Data and local databases
+data/
 *.duckdb
+*.duckdb.wal
+
+# dbt build output
+target/
+logs/
 dbt_packages/
 dbt_internal_packages/
-logs/
-target/
+*.log
